@@ -6,6 +6,7 @@ Zero-WSL, native Windows Terminal &amp; PowerShell 7 setup with Bash/Zsh keybind
 A complete, zero-WSL, native Windows setup guide to transform **PowerShell 7** and **Windows Terminal** into a fast, Bash/Zsh-like development environment using **WinGet**.
 
 ---
+<img width="1114" height="894" alt="image" src="https://github.com/user-attachments/assets/527bddf9-a8e6-471b-9143-2db2e6361608" />
 
 ## Table of Contents
 
